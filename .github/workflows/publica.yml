@@ -1,0 +1,21 @@
+# Junta los trozos del .zip que llegan a la rama «paquete» y los publica como versión.
+name: Publicar el juego
+on:
+  push:
+    branches: [paquete]
+permissions:
+  contents: write
+jobs:
+  publica:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Juntar, comprobar y publicar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          ETIQUETA=$(cat etiqueta.txt)
+          cat trozo_* > Proyecto6371_Acto1.zip
+          sha256sum -c suma.txt
+          gh release create "$ETIQUETA" Proyecto6371_Acto1.zip suma.txt --repo "$GITHUB_REPOSITORY" --target main --latest --title "Proyecto 6371 · Acto I ($ETIQUETA)" --notes-file notas.md
