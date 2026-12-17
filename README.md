@@ -1,4 +1,4 @@
-# Proyecto 6371 · Acto I (versión de prueba)
+# Proyecto 6371 · Acto I (versión de prueba 0.3)
 
 Excavar hasta el centro de la Tierra, en 1962, con permiso por triplicado. Para Windows 10 u 11 de 64 bits.
 
@@ -13,7 +13,7 @@ Excavar hasta el centro de la Tierra, en 1962, con permiso por triplicado. Para 
 
 ## Jugar con más gente
 
-Hace falta [Tailscale](https://tailscale.com/download) abierto y con la sesión iniciada en todos los equipos, y que todo el mundo tenga esta misma versión. Hay 8 plazas; hasta ahora se ha probado con 3.
+Hace falta [Tailscale](https://tailscale.com/download) abierto y con la sesión iniciada en todos los equipos, y que todo el mundo tenga esta misma versión. Hay 8 plazas; se ha probado con 3 por Tailscale y con 5 en un mismo equipo.
 
 **Quien abre la partida:** «Nueva expedición» > «Empezar con gente», rellene el formulario y «Firmar y abrir la puerta». Se abre una sala de espera junto a la hoguera: pulse «Copiar» y dé la dirección a los demás. Cuando estén todos, «Empezar la expedición»: la presentación se ve a la vez en todos los equipos. Solo quien abre la partida puede saltarla (mantener Espacio), y la salta para todos.
 
