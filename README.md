@@ -15,7 +15,9 @@ Excavar hasta el centro de la Tierra, en 1962, con permiso por triplicado. Para 
 
 Hace falta [Tailscale](https://tailscale.com/download) abierto y con la sesión iniciada en todos los equipos, y que todo el mundo tenga esta misma versión. Hay 8 plazas; hasta ahora se ha probado con 3.
 
-**Quien abre la partida:** «Nueva expedición», rellene el formulario y «Firmar y abrir la puerta» (o «Continuar» > «Seguir y abrir la puerta»). Ya dentro, pulse Esc: arriba pone «Para entrar aquí:» y la dirección. Désela a los demás.
+**Quien abre la partida:** «Nueva expedición» > «Empezar con gente», rellene el formulario y «Firmar y abrir la puerta». Se abre una sala de espera junto a la hoguera: pulse «Copiar» y dé la dirección a los demás. Cuando estén todos, «Empezar la expedición»: la presentación se ve a la vez en todos los equipos. Solo quien abre la partida puede saltarla (mantener Espacio), y la salta para todos.
+
+Si ya tiene partida, «Continuar» > «Seguir y abrir la puerta»: se entra sin sala ni presentación, y la dirección sale al pulsar Esc.
 
 **Quien se une:** acepte la invitación de Tailscale que le hayan dado, elija «Unirse a otra», rellene su formulario con un nombre distinto al de los demás, pegue la dirección en el recuadro y pulse «Llamar».
 
@@ -23,7 +25,8 @@ Dentro de la partida, la tecla **P** enseña quién está y con qué retraso.
 
 ## Si algo falla
 
-- **«No contesta nadie en esa dirección»:** compruebe que Tailscale diga «Connected» en los dos equipos, que la invitación esté aceptada y que quien abre la partida ya esté en el campamento.
+- **«No contesta nadie en esa dirección»:** compruebe que Tailscale diga «Connected» en los dos equipos, que la invitación esté aceptada y que quien abre la partida ya esté en la sala de espera o jugando.
+- **«Esa expedición usa otra versión del juego», o se queda en «Llamando…»:** descárguenlo de nuevo todos, del enlace de arriba.
 - **Va lento:** pulse P. Si las «imágenes por segundo» son pocas, es el equipo: «Carta de ajustes» > calidad Baja. Si los ms pasan de 150, es la conexión.
 
 El `.zip` trae estas mismas instrucciones en `LEEME.txt`, con la lista de teclas. Este repositorio solo contiene la descarga, no el código del juego.
